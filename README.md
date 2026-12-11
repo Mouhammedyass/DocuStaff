@@ -34,7 +34,17 @@ To ensure the smallest possible APK binary size for budget Android devices ( tar
 
 ```bash
 flutter build apk --split-per-abi --release
+
 ```
+## 🚀 Quick Start
+
+```bash
+git clone [https://github.com/Mouhammedyass/DocuStaff.git](https://github.com/Mouhammedyass/DocuStaff.git)
+cd DocuStaff
+flutter pub get
+flutter run
+```
+
 ---
 
 ## 💻 Developer
